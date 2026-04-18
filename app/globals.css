@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: #f7f3ec;
+  color: #1f1d1a;
+  -webkit-font-smoothing: antialiased;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, .serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #d4c9b4; border-radius: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Subtle paper texture effect */
+.paper-bg {
+  background-color: #f7f3ec;
+  background-image: radial-gradient(circle at 1px 1px, rgba(31, 29, 26, 0.02) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Smooth tab transitions */
+.tab-fade {
+  animation: fadeIn 0.25s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
